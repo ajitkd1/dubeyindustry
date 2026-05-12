@@ -649,8 +649,8 @@ textarea {
     inset: 70px 1rem auto auto;
     right: 0;
     left: 1rem;
-    background: rgba(255, 255, 255, 0.96);
-    border: 1px solid rgba(214, 224, 242, 0.95);
+    background: rgba(7, 27, 58, 0.95);
+    border: 1px solid rgba(0, 102, 255, 0.3);
     border-radius: 18px;
     box-shadow: var(--shadow);
     flex-direction: column;
@@ -660,11 +660,11 @@ textarea {
   }
 
   .main-nav a {
-    color: var(--text);
+    color: #ffffff;
   }
 
   .main-nav a:hover {
-    color: var(--primary);
+    color: var(--accent);
   }
 
   .main-nav.open {
