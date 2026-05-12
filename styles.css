@@ -125,12 +125,6 @@ textarea {
   background: transparent;
   cursor: pointer;
   padding: 0.5rem;
-  width: 44px;
-  height: 44px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
 }
 
 .menu-toggle span {
@@ -642,6 +636,11 @@ textarea {
 
   .menu-toggle {
     display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 44px;
+    height: 44px;
     order: 2;
   }
 
