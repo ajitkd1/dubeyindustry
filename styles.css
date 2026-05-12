@@ -131,7 +131,7 @@ textarea {
   display: block;
   width: 24px;
   height: 2px;
-  background: var(--text);
+  background: #ffffff;
   margin: 5px 0;
   transition: transform 0.2s ease;
 }
