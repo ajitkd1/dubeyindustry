@@ -631,7 +631,7 @@ textarea {
   }
 
   .menu-toggle {
-    display: inline-flex;
+    display: inline-flex !important;
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -640,6 +640,9 @@ textarea {
     order: 2;
     flex-shrink: 0;
     padding: 0.5rem;
+    background: rgba(0, 102, 255, 0.2);
+    border-radius: 8px;
+    margin-right: 0.5rem;
   }
 
   .language-selector {
