@@ -202,6 +202,10 @@ textarea {
   line-height: 1.02;
 }
 
+.hero h1 {
+  color: #ffffff;
+}
+
 .hero p {
   max-width: 42rem;
   color: rgba(255, 255, 255, 0.8);
@@ -307,6 +311,15 @@ textarea {
   opacity: 0;
   transform: translateY(30px);
   transition: opacity 0.85s ease, transform 0.85s ease;
+}
+
+#products {
+  background: linear-gradient(180deg, #0f204d 0%, #162f6b 100%);
+}
+
+#products .section-header p,
+#products .section-header h2 {
+  color: #ffffff;
 }
 
 .section.active,
@@ -448,7 +461,7 @@ textarea {
 .contact-grid {
   display: grid;
   gap: 1.75rem;
-  max-width: 740px;
+  max-width: min(80vw, 900px);
   margin: 0 auto;
 }
 
