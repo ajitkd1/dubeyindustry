@@ -617,14 +617,25 @@ textarea {
 }
 
 @media (max-width: 720px) {
+  .header-inner {
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .brand {
+    flex: 1;
+    min-width: 0;
+  }
+
   .language-selector {
     width: 100%;
-    order: 1;
+    order: 3;
     margin: 0.5rem 0 0;
   }
 
   .menu-toggle {
     display: inline-flex;
+    order: 2;
   }
 
   .main-nav {
